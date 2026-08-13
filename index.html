@@ -177,6 +177,22 @@ body{font-family:'Inter',system-ui,sans-serif;background:#010129;color:var(--t1)
 .xbtn{margin:0 16px 16px;width:calc(100% - 32px);padding:11px;border-radius:10px;background:var(--nv2);border:1px solid #1b2a63;color:#fff;font-weight:700;font-size:12px;cursor:pointer;font-family:inherit}
 .xbtn:hover{border-color:var(--acc2)}
 .empty{color:var(--t3);font-size:11px;padding:14px;text-align:center}
+.ochip{display:inline-flex;align-items:center;gap:3px;background:#FF7800;color:#fff;font-weight:800;border-radius:4px;padding:1px 4px;font-size:9px;line-height:1;vertical-align:middle;text-transform:none}
+.nlogo{display:inline-block;height:7px;width:19px;background:url('data:image/png;base64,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') left center/contain no-repeat;vertical-align:middle;flex:0 0 auto}
+.ochip.lg{font-size:11px;padding:2px 6px;gap:4px;border-radius:5px}
+.ochip.lg .nlogo{height:10px;width:27px}
+.stkwrap{margin:6px 0 2px}
+.stkhd{font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--t3);padding:0 14px 6px;display:flex;align-items:center;gap:5px}
+.streaks{display:flex;gap:10px;overflow-x:auto;padding:0 14px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.streaks::-webkit-scrollbar{height:6px}.streaks::-webkit-scrollbar-thumb{background:#2a3644;border-radius:3px}
+.stk{cursor:pointer;flex:0 0 auto;min-width:224px;max-width:300px;display:flex;border-radius:12px;overflow:hidden;background:var(--bg2);border:1px solid var(--brd)}
+.stk-lg{flex:0 0 50px;display:flex;align-items:center;justify-content:center}
+.stk-bd{padding:7px 11px;display:flex;flex-direction:column;gap:4px;min-width:0;justify-content:center}
+.stk-t{font-weight:800;font-size:12.5px;color:#fff;display:flex;align-items:center;gap:4px;white-space:nowrap}
+.stk-t span.mkw{overflow:hidden;text-overflow:ellipsis}
+.stk-num{font-size:16px;font-weight:900;color:#ff9a3c}
+.stk-f{font-size:10.5px;color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stk-o{margin-top:1px}
 </style></head>
 <body>
 <div class="hdr"><div class="hdr-in">
@@ -220,6 +236,88 @@ function sv(v){return (v||'').split(',')[0].trim().replace(/\s+(Stadium|Park|Dom
 function meta(t){return M[t]||{c:'#334',a:'#889',t:'#fff',ab:(t||'?').slice(0,3).toUpperCase(),nk:t};}
 function esc(s){return (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function od(o){return o!=null?'$'+o.toFixed(2):'—';}
+function oddChip(o,big){return o!=null?`<span class="ochip${big?' lg':''}">${od(o)}<i class="nlogo"></i></span>`:'—';}
+function abbrNm(n){const p=String(n).trim().split(' ');return p.length<2?n:p[0][0]+'. '+p.slice(1).join(' ');}
+function streakLen(games,pred){let c=0;for(const g of games){if(pred(g))c++;else break;}return c;}
+function playerStreaks(fx,side){
+ const team=side==='home'?fx.home:fx.away, opp=side==='home'?fx.away:fx.home;
+ const oppAb=meta(opp).ab, venK=fx.venueKey, isHome=side==='home'?1:0;
+ const sq=side==='home'?fx.homeSquad:fx.awaySquad; const out=[];
+ for(const p of sq){
+   const all=[...plogs(p.name)].sort((a,b)=>a.date<b.date?1:-1); if(!all.length)continue;
+   const cp=canon(p.pos); const nm=abbrNm(p.name); const fac=[];
+   fac.push([all,'Try Streak',0]);
+   fac.push([all.filter(g=>g.home===isHome), isHome?'Try Streak at Home':'Try Streak in Away Games',1]);
+   const vsG=all.filter(g=>g.oppFull===opp);
+   if(side==='away') fac.push([all.filter(g=>vk(g.venue)===venK),'Try Streak at '+fx.venue,3]);
+   fac.push([vsG,'Try Streak vs '+opp,2]);
+   const posG=vsG.filter(g=>g.pos===cp);
+   if(posG.length && posG.length!==vsG.length) fac.push([posG, pab(cp)+' Try Streak vs '+meta(opp).ab,4]);
+   fac.push([all.filter(g=>g.dow===fx.dow),'Try Streak for '+fx.dow+' fixtures',7]);
+   fac.push([all.filter(g=>g.night===fx.night),'Try Streak in '+(fx.night?'Night':'Day')+' games',6]);
+   for(const [gs,label,fi] of fac){const st=streakLen(gs,g=>g.tries>=1);
+     if(st>=3) out.push({type:'p',team,side,j:p.j,fi,streak:st,name:nm,label,odds:p.odds.anytime});}
+ }
+ return out;
+}
+function teamStreaks(fx,side){
+ const team=side==='home'?fx.home:fx.away, opp=side==='home'?fx.away:fx.home;
+ const venK=fx.venueKey, isHome=side==='home'?1:0;
+ const gs0=[...(TG[team]||[])].sort((a,b)=>a.date<b.date?1:-1); if(!gs0.length)return [];
+ const sH=effLines(fx).H, lineT=side==='home'?sH:-sH, lineAbs=Math.abs(sH);
+ const tp=line(fx,'Total Points'), teamPts=line(fx,team+' Total Points'), teamTries=line(fx,team+' Total Tries');
+ const mo=matchOdds(fx);
+ const lineOdds=Object.fromEntries((fx.team['Line']||{entrants:[]}).entrants);
+ const tpEnt=Object.fromEntries((fx.team['Total Points']||{entrants:[]}).entrants);
+ const tPtsEnt=Object.fromEntries(((fx.team[team+' Total Points'])||{entrants:[]}).entrants);
+ const tTriEnt=Object.fromEntries(((fx.team[team+' Total Tries'])||{entrants:[]}).entrants);
+ const markets=[
+  {pred:g=>g.result==='W',mkt:'Win Streak',odds:mo[team]},
+  {pred:g=>g.result==='L',mkt:'Losing Streak',odds:mo[opp],loss:1},
+  {pred:g=>g.margin>lineT,mkt:lineAbs+' Line Covered',odds:lineOdds[team]},
+  {pred:g=>g.margin<lineT,mkt:lineAbs+' Line Failed',odds:lineOdds[opp]},
+  {pred:g=>g.total>tp,mkt:'Points Over '+tp,odds:tpEnt['Over'],sym:1},
+  {pred:g=>g.total<tp,mkt:'Points Under '+tp,odds:tpEnt['Under'],sym:1},
+  {pred:g=>g.pf>teamPts,mkt:'Team Points Over '+teamPts,odds:tPtsEnt['Over']},
+  {pred:g=>g.pf<teamPts,mkt:'Team Points Under '+teamPts,odds:tPtsEnt['Under']},
+  {pred:g=>g.triesFor>teamTries,mkt:'Team Tries Over '+teamTries,odds:tTriEnt['Over']},
+  {pred:g=>g.triesFor<teamTries,mkt:'Team Tries Under '+teamTries,odds:tTriEnt['Under']},
+ ];
+ const gsR=gs0.filter(g=>g.season>=2024);   // recent-form window keeps form streaks current
+ const fac=[[gsR,team,'all']];
+ fac.push([gsR.filter(g=>g.home===isHome), team+(isHome?' at Home':' Away'),'ha']);
+ if(side==='away') fac.push([gsR.filter(g=>vk(g.venue)===venK), team+' at '+fx.venue,'venue']);
+ fac.push([gs0.filter(g=>g.oppFull===opp), team+' vs '+opp, 'vs']);
+ fac.push([gsR.filter(g=>g.dow===fx.dow), team+' in '+fx.dow+' fixtures','dow']);
+ fac.push([gsR.filter(g=>g.night===fx.night), team+' in '+(fx.night?'Night':'Day')+' games','dn']);
+ const out=[];
+ for(const [gs,facLabel,fk] of fac){
+   for(const mk of markets){
+     if(fk==='vs'){ if(mk.loss) continue; if(mk.sym && side==='away') continue; }
+     const st=streakLen(gs,mk.pred);
+     if(st>=3) out.push({type:'t',team,fk,streak:st,name:mk.mkt,label:facLabel,odds:mk.odds});
+   }
+ }
+ return out;
+}
+function streakTile(s,gi){const m=meta(s.team);
+ const tap=s.type==='p'?`openP(${gi},'${s.side}',${s.j},${s.fi})`:`openStreakT(${gi},'${s.fk}')`;
+ return `<div class="stk" onclick="${tap}"><div class="stk-lg" style="background:${m.c}">${badge(s.team,34)}</div>`
+  +`<div class="stk-bd"><div class="stk-t"><span class="stk-num">${s.streak}</span>🔥 <span class="mkw">${esc(s.name)}</span></div>`
+  +`<div class="stk-f">${esc(s.label)}</div>${s.odds!=null?`<div class="stk-o">${oddChip(s.odds,1)}</div>`:''}</div></div>`;}
+function streaksRow(fx){
+ const gi=S.gi;
+ let list;
+ if(S.tab==='team'){   // Team Stats -> team market streaks only
+   list=teamStreaks(fx,'home').concat(teamStreaks(fx,'away')).sort((a,b)=>b.streak-a.streak);
+ }else{                // Player Stats -> tryscorer streaks only
+   list=playerStreaks(fx,'home').concat(playerStreaks(fx,'away')).sort((a,b)=>b.streak-a.streak);
+ }
+ const seen=new Set(), uniq=[];
+ for(const s of list){const k=s.type+s.team+s.name+s.label; if(seen.has(k))continue; seen.add(k); uniq.push(s);}
+ const top=uniq.slice(0,36); if(!top.length)return '';
+ return `<div class="stkwrap"><div class="stkhd">🔥 Notable Streaks</div><div class="streaks">${top.map(s=>streakTile(s,gi)).join('')}</div></div>`;
+}
 function ordn(n){if(!n)return '—';const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0]);}
 function oddsCol(o){if(o==null)return['#5c6878','rgba(92,104,120,.12)'];if(o<=1.6)return['#04120d','linear-gradient(135deg,#00ffaa,#00d4a0)'];if(o<=2.5)return['#00ffaa','rgba(0,255,170,.13)'];if(o<=4.5)return['#4fd1c5','rgba(79,209,197,.12)'];if(o<=9)return['#c9b458','rgba(234,179,8,.12)'];return['#8b95a5','rgba(139,149,165,.10)'];}
 function srCol(p){if(p==null)return'#5c6878';if(p>=50)return'#00ffaa';if(p>=30)return'#eab308';return'#ef4444';}
@@ -265,7 +363,7 @@ function tileSR(p,fx,side){
  return sr(applyFilter(baseGames(plogs(p.name)),fx,side,p.pos));}
 function tile(p,fx,side){
  const m=meta(side==='home'?fx.home:fx.away);const o=p.odds[MK[S.mk].od];const s=tileSR(p,fx,side);const sc=srCol(s.p);const rev=side==='away';
- const odtxt=o!=null?` · <b class="nd">${od(o)}</b>`:'';
+ const odtxt=o!=null?` · ${oddChip(o)}`:'';
  return `<div class="pt ${rev?'r':''}" onclick='openP(${S.gi},"${side}",${p.j})'>
    <div class="jn" style="background:${m.c};color:${m.t}">${p.j}</div>
    <div class="info"><div class="pnm">${esc(p.name)}</div><div class="psub">${esc(pfull(p.pos))}${odtxt}</div></div>
@@ -282,7 +380,7 @@ function teamCol(fx,side){
 
 /* team markets */
 function opillHTML(o){const [tc,bg]=oddsCol(o);return `<span class="opill" style="color:${tc};background:${bg}">${od(o)}</span>`;}
-function mkRows(ents){return ents.map(([n,o])=>`<div class="mrow"><b>${esc(n)}</b>${opillHTML(o)}</div>`).join('');}
+function mkRows(ents){return ents.map(([n,o])=>`<div class="mrow"><b>${esc(n)}</b>${oddChip(o)}</div>`).join('');}
 function teamMarkets(fx){const T=fx.team,order=[['Match Betting','Head to Head'],['Line','Handicap'],['Total Points',null],['Total Tries',null],['First Team To Score',null],['Both Teams To Score A Try',null],['First Half Result','1st Half'],['Highest Scoring Half',null],['Race to 10 Points',null],['Race to 20 Points',null],['Race to 30 Points',null],['Winning Margin (5 pt)','5pt bands']];
  let cards=order.filter(([k])=>T[k]).map(([k,l])=>{const mkt=T[k];const sub=mkt.handicap!=null?(l?l+' · '+mkt.handicap:String(mkt.handicap)):l;return `<div class="mcard"><h4>${esc(k)}${sub?`<span>${esc(sub)}</span>`:''}</h4>${mkRows(mkt.entrants)}</div>`;});
  [fx.home,fx.away].forEach(t=>['Total Points','Total Tries'].forEach(s=>{const k=t+' '+s;if(T[k]){const mkt=T[k];cards.push(`<div class="mcard"><h4>${esc(k)}${mkt.handicap!=null?`<span>${mkt.handicap}</span>`:''}</h4>${mkRows(mkt.entrants)}</div>`);}}));
@@ -428,7 +526,7 @@ function seg(key,opts){return `<div class="seg">${opts.map(([k,l])=>`<button cla
 function render(){
  const fx=FIX[S.gi];bgFor(fx);
  if(S.tab==='team'){const tflto=[['all','All'],['ha','H/A'],['h2h','H2H'],['venue','Venue'],['dn',fx.night?'Night':'Day'],['dow',fx.dow||'Day'],['rnd','Round']];
-  document.getElementById('app').innerHTML=matchHead(fx)+tabBtns()
+  document.getElementById('app').innerHTML=matchHead(fx)+tabBtns()+streaksRow(fx)
    +`<div class="ctrls"><div class="crow"><div class="grp"><span class="clab">Filter</span>${segMulti(tflto)}</div><div class="grp"><span class="clab">Period</span>${seg('tper',PERO)}</div></div></div>`
    +`<div class="sec"><div class="stit">Team Form</div><div id="cmpwrap">${teamCompare(fx)}</div></div>`
    +`<div class="sec"><div class="stit">Game Logs · 2008–2026</div><div id="logwrap" class="logcols">${teamLog(fx,fx.home)}${teamLog(fx,fx.away)}</div></div>`
@@ -437,12 +535,16 @@ function render(){
    <div class="crow"><div class="grp"><span class="clab">Filter</span>${seg('flt',FLTO)}</div><div class="grp"><span class="clab">Period</span>${seg('per',PERO)}</div></div>
    <div class="crow"><div class="grp"><span class="clab">Market</span>${seg('mk',MKO)}</div><div class="grp"><span class="clab">View</span>${seg('view',[['list','Team List'],['strike','Strike Rate']])}</div></div>
  </div>`;
- document.getElementById('app').innerHTML=matchHead(fx)+tabBtns()+ctrls+`<div class="cols">${teamCol(fx,'home')}${teamCol(fx,'away')}</div>`+footer();
+ document.getElementById('app').innerHTML=matchHead(fx)+tabBtns()+streaksRow(fx)+ctrls+`<div class="cols">${teamCol(fx,'home')}${teamCol(fx,'away')}</div>`+footer();
 }
 function footer(){return `<div class="ftr">NPC Dashboard · Hilux NPC 2026 Round 3 · Odds: <b style="color:var(--accB)">Neds</b>${P.oddsAsOf?` (as of ${esc(P.oddsAsOf)})`:''} · Games from NPC seasons 2008–2026</div>`;}
 
 /* player modal */
-function openP(g,side,j){const fx=FIX[g];const sq=side==='home'?fx.homeSquad:fx.awaySquad;const p=sq.find(x=>x.j===j);if(!p)return;S.mp={g,side,j};renderModal();}
+function openP(g,side,j,of){const fx=FIX[g];const sq=side==='home'?fx.homeSquad:fx.awaySquad;const p=sq.find(x=>x.j===j);if(!p)return;S.mp={g,side,j,of:of||0};renderModal();
+ if(of){const el=document.getElementById('fbody'+of);if(el)setTimeout(()=>el.scrollIntoView({block:'center'}),30);}}
+function openStreakT(gi,fk){const map={all:[],ha:['ha'],venue:['venue'],vs:['h2h'],dow:['dow'],dn:['dn']};
+ S.gi=gi;S.tab='team';S.tflt=map[fk]||[];S.tper='l10';S.adj={};S.adjOpen={};render();hdr();
+ const el=document.getElementById('logwrap');if(el)setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'start'}),40);}
 function closeP(){S.mp=null;document.getElementById('modal').innerHTML='';}
 function factorDefs(fx,side,p,all){const opp=oppOf(fx,side),homeGame=side==='home',team=side==='home'?fx.home:fx.away;const cp=canon(p.pos);const P=periodSlice;
  return [
@@ -495,7 +597,7 @@ function renderModal(){
    [`${meta(team).ab} ${pa} Rank`,ordn(rankT),rankCol(rankT)],[`${meta(opp).ab} ${pa} Rank`,ordn(rankO),rankCol(rankO)]];
  const facts=factorDefs(fx,side,p,all);
  const cRole=p.pos==='Inside Centre'?'IC':p.pos==='Outside Centre'?'OC':null;
- const body=facts.map((f,i)=>{const s=sr(f.games);const sc2=srCol(s.p);const open=i===0;
+ const body=facts.map((f,i)=>{const s=sr(f.games);const sc2=srCol(s.p);const open=i===(S.mp.of||0);
    return `<div class="fact" style="border-color:${sc2}"><div class="fhead" onclick="tglF(${i})"><div class="fl">${esc(f.label)}</div><div class="fr"><div class="fn">${s.n?`${s.t} tries in ${s.n} games`:'—'}</div><div class="fsr" style="color:${sc2}">${s.p!=null?s.p+'%':'—'}</div><div class="arw${open?' o':''}" id="arw${i}">▾</div></div></div><div id="fbody${i}" style="display:${open?'block':'none'}">${gameTable(f.games,f.mode,f.col,cRole)}</div></div>`;
  }).join('');
  document.getElementById('modal').innerHTML=`<div class="ovl" onclick="if(event.target===this)closeP()"><div class="mod">
@@ -505,7 +607,7 @@ function renderModal(){
       <div class="mlogo">${LOGOS[team]?`<img src="${LOGOS[team].d}" alt="${meta(team).ab}">`:badge(team,64,12)}</div>
       <div class="mhcol">
         <div class="nm" style="color:${m.t}">${esc(p.name)}</div>
-        <div class="mt" style="color:${m.t};opacity:.92">${esc(team)} · ${esc(pfull(p.pos))}${o!=null?` · <span class="nd" style="opacity:1">${MK[S.mk].lbl}: ${od(o)} (Neds)</span>`:''}</div>
+        <div class="mt" style="color:${m.t};opacity:.92">${esc(team)} · ${esc(pfull(p.pos))}${o!=null?` · <span style="opacity:1">${MK[S.mk].lbl}: ${oddChip(o,1)}</span>`:''}</div>
         <div class="scards">${sc.map(([l,v,col])=>`<div class="scard"><div class="v" style="${col?`color:${col}`:''}">${v}</div><div class="l">${esc(String(l))}</div></div>`).join('')}</div>
       </div>
     </div>
